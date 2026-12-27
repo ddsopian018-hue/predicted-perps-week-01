@@ -1,0 +1,1 @@
+{"description":"Northstar Perp Ballast: low-variance long/flat crypto perps bot for predicted-perps-week-01","engines":{"node":">=22"},"name":"northstar-perp-ballast","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
